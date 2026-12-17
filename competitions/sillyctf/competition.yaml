@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: sillyctf
+name: SillyCTF
+country: US
+organizer:
+  name: Penn State CCSO
+  website: http://psuccso.org/
+website: https://sillyctf.psuccso.org/
+description: SillyCTF is a capture-the-flag competition organised by Penn State CCSO. The archive contains 1 edition(s), from 2025 to 2025.
+metadata:
+  established_year: 2025
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1233/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2637
+  url: https://ctftime.org/event/2637/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SillyCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
