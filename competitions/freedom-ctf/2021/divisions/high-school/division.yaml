@@ -1,0 +1,9 @@
+schema_version: '1.0'
+id: high-school
+name: High School
+original_name: High-school
+competition_id: freedom-ctf
+edition_year: 2021
+description: 'Eligibility division reported by CTFtime: High-school.'
+verification: needs_scope_review
+notes: null
