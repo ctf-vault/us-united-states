@@ -1,0 +1,58 @@
+schema_version: '1.0'
+id: uiuctf
+name: UIUCTF
+country: US
+organizer:
+  name: SIGPwny
+  website: https://illinois.edu/
+website: https://uiuc.tf/
+description: UIUCTF is a capture-the-flag competition organised by SIGPwny. The archive contains 8 edition(s), from 2018 to 2026.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/95/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 587
+  url: https://ctftime.org/event/587/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1075
+  url: https://ctftime.org/event/1075/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1372
+  url: https://ctftime.org/event/1372/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1600
+  url: https://ctftime.org/event/1600/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1899
+  url: https://ctftime.org/event/1899/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2275
+  url: https://ctftime.org/event/2275/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2640
+  url: https://ctftime.org/event/2640/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3148
+  url: https://ctftime.org/event/3148/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UIUCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

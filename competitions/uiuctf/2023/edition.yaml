@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: uiuctf-2023
+competition_id: uiuctf
+year: 2023
+name: UIUCTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-07-01'
+  end: '2023-07-03'
+statistics:
+  participant_count: 189
+  challenge_count: null
+references:
+- title: CTFtime event 1899
+  url: https://ctftime.org/event/1899/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UIUCTF/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

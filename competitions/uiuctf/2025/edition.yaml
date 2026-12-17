@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: uiuctf-2025
+competition_id: uiuctf
+year: 2025
+name: UIUCTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-07-26'
+  end: '2025-07-28'
+statistics:
+  participant_count: 155
+  challenge_count: null
+references:
+- title: CTFtime event 2640
+  url: https://ctftime.org/event/2640/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UIUCTF/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
