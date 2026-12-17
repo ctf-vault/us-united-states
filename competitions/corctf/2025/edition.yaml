@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: corctf-2025
+competition_id: corctf
+year: 2025
+name: corCTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-08-30'
+  end: '2025-09-01'
+statistics:
+  participant_count: 88
+  challenge_count: null
+references:
+- title: CTFtime event 2763
+  url: https://ctftime.org/event/2763/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/corCTF/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

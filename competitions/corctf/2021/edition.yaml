@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: corctf-2021
+competition_id: corctf
+year: 2021
+name: corCTF 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-08-21'
+  end: '2021-08-23'
+statistics:
+  participant_count: 142
+  challenge_count: null
+references:
+- title: CTFtime event 1364
+  url: https://ctftime.org/event/1364/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/corCTF/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

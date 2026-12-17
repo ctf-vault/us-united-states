@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: corctf
+name: corCTF
+country: US
+organizer:
+  name: Crusaders of Rust
+  website: null
+website: https://2025.cor.team/
+description: corCTF is a capture-the-flag competition organised by Crusaders of Rust. The archive contains 5 edition(s), from 2021 to 2025.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/627/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1364
+  url: https://ctftime.org/event/1364/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1656
+  url: https://ctftime.org/event/1656/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1928
+  url: https://ctftime.org/event/1928/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2282
+  url: https://ctftime.org/event/2282/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2763
+  url: https://ctftime.org/event/2763/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/corCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
