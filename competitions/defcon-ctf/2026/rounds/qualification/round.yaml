@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: defcon-ctf
+edition_year: 2026
+division_id: null
+name: Qualifiers
+original_name: 2026 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2026-05-22'
+  end: '2026-05-24'
+statistics:
+  challenge_count: 21
+  participant_count: 528
+references:
+- title: CTFtime event 3205
+  url: https://ctftime.org/event/3205/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DEFCON/2026/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

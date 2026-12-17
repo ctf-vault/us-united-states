@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: defcon-ctf
+edition_year: 2019
+division_id: null
+name: Qualifiers
+original_name: 2019 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2019-05-11'
+  end: '2019-05-13'
+statistics:
+  challenge_count: 19
+  participant_count: 286
+references:
+- title: CTFtime event 762
+  url: https://ctftime.org/event/762/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DEFCON/2019/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

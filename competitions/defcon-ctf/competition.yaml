@@ -1,0 +1,58 @@
+schema_version: '1.0'
+id: defcon-ctf
+name: DEFCON
+country: US
+organizer:
+  name: Order of the Overflow
+  website: null
+website: https://bbbirds.org/
+description: DEFCON is a capture-the-flag competition organised by Order of the Overflow. The archive contains 8 edition(s), from 2018 to 2026.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 608
+  url: https://ctftime.org/event/608/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 762
+  url: https://ctftime.org/event/762/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 994
+  url: https://ctftime.org/event/994/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1254
+  url: https://ctftime.org/event/1254/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1661
+  url: https://ctftime.org/event/1661/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2229
+  url: https://ctftime.org/event/2229/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2604
+  url: https://ctftime.org/event/2604/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3205
+  url: https://ctftime.org/event/3205/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DEFCON
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: defcon-ctf-2018
+competition_id: defcon-ctf
+year: 2018
+name: DEFCON 2018
+status: completed
+verification: verified
+dates:
+  start: '2018-05-12'
+  end: '2018-05-14'
+statistics:
+  participant_count: 226
+  challenge_count: null
+references:
+- title: CTFtime event 608
+  url: https://ctftime.org/event/608/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DEFCON/2018/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

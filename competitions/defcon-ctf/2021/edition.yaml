@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: defcon-ctf-2021
+competition_id: defcon-ctf
+year: 2021
+name: DEFCON 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-05-01'
+  end: '2021-05-03'
+statistics:
+  participant_count: 295
+  challenge_count: null
+references:
+- title: CTFtime event 1254
+  url: https://ctftime.org/event/1254/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DEFCON/2021/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
