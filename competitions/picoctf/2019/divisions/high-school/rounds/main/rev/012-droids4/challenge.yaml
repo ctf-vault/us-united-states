@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: picoctf-2019-high-school-main-rev-012
+name: droids4
+slug: 012-droids4
+original_name: droids4
+competition_id: picoctf
+edition_year: 2019
+division_id: high-school
+round_id: main
+category: rev
+original_category: rev
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/picoCTF/2019/rev/droids4
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: picoctf-2020
+competition_id: picoctf
+year: 2020
+name: picoCTF 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-10-01'
+  end: '2020-10-30'
+statistics:
+  participant_count: 8
+  challenge_count: null
+references:
+- title: CTFtime event 1150
+  url: https://ctftime.org/event/1150/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/picoCTF/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

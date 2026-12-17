@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: picoctf-2019
+competition_id: picoctf
+year: 2019
+name: picoCTF 2019
+status: completed
+verification: verified
+dates:
+  start: '2019-09-27'
+  end: '2019-10-11'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime event 914
+  url: https://ctftime.org/event/914/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/picoCTF/2019
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

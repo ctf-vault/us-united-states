@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: picoctf
+name: picoCTF
+country: US
+organizer:
+  name: M^-4
+  website: http://cylab.cmu.edu/
+website: https://play.picoctf.org/events/3
+description: picoCTF is a capture-the-flag competition organised by M^-4. The archive contains 2 edition(s), from 2019 to 2020.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/194/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 914
+  url: https://ctftime.org/event/914/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1150
+  url: https://ctftime.org/event/1150/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/picoCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
