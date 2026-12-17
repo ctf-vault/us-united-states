@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: bearcat-ctf
+name: Bearcat
+country: US
+organizer:
+  name: Cyber@UC
+  website: http://www.uc.edu/
+website: https://bearcatctf.io/
+description: Bearcat is a capture-the-flag competition organised by Cyber@UC. The archive contains 3 edition(s), from 2024 to 2026.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1032/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2208
+  url: https://ctftime.org/event/2208/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2596
+  url: https://ctftime.org/event/2596/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3046
+  url: https://ctftime.org/event/3046/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Bearcat
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
