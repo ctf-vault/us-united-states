@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: perfectblue-ctf
+name: perfectblue
+country: US
+organizer:
+  name: perfect blue
+  website: null
+website: https://ctf.perfect.blue/
+description: perfectblue is a capture-the-flag competition organised by perfect blue. The archive contains 3 edition(s), from 2020 to 2023.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/469/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1121
+  url: https://ctftime.org/event/1121/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1371
+  url: https://ctftime.org/event/1371/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1763
+  url: https://ctftime.org/event/1763/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/perfectblue
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: perfectblue-ctf
+edition_year: 2021
+division_id: null
+name: Main
+original_name: '2021'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2021-10-09'
+  end: '2021-10-11'
+statistics:
+  challenge_count: 22
+  participant_count: 169
+references:
+- title: CTFtime event 1371
+  url: https://ctftime.org/event/1371/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/perfectblue/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null
