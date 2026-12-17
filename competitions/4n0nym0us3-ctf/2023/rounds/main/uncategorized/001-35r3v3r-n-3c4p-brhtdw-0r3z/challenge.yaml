@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: 4n0nym0us3-ctf-2023-main-uncategorized-001
+name: 35r3v3R_n_3c4p_brhtdW_0r3Z
+slug: 001-35r3v3r-n-3c4p-brhtdw-0r3z
+original_name: 35r3v3R_n_3c4p_brhtdW_0r3Z
+competition_id: 4n0nym0us3-ctf
+edition_year: 2023
+division_id: null
+round_id: main
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/4N0NYM0US3/2023/35r3v3R_n_3c4p_brhtdW_0r3Z
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

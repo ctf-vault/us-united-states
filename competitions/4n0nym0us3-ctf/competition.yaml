@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: 4n0nym0us3-ctf
+name: 4N0NYM0US3
+country: US
+organizer:
+  name: WyteHat
+  website: null
+website: https://anony.xn--4z8h.fm/
+description: 4N0NYM0US3 is a capture-the-flag competition organised by WyteHat. The archive contains 1 edition(s), from 2023 to 2023.
+metadata:
+  established_year: 2023
+  recurring: false
+  formats:
+  - hack-quest
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/961/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2028
+  url: https://ctftime.org/event/2028/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/4N0NYM0US3
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
