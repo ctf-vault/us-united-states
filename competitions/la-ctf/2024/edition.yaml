@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: la-ctf-2024
+competition_id: la-ctf
+year: 2024
+name: LA CTF 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-02-17'
+  end: '2024-02-18'
+statistics:
+  participant_count: 209
+  challenge_count: null
+references:
+- title: CTFtime event 2102
+  url: https://ctftime.org/event/2102/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LA/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

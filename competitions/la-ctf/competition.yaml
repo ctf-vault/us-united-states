@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: la-ctf
+name: LA CTF
+country: US
+organizer:
+  name: PBR | UCLA
+  website: https://www.ucla.edu/
+website: https://lac.tf/
+description: LA CTF is a capture-the-flag competition organised by PBR | UCLA. The archive contains 4 edition(s), from 2023 to 2026.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/820/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1732
+  url: https://ctftime.org/event/1732/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2102
+  url: https://ctftime.org/event/2102/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2592
+  url: https://ctftime.org/event/2592/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3015
+  url: https://ctftime.org/event/3015/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LA
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
