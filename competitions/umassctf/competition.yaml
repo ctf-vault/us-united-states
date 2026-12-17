@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: umassctf
+name: UMassCTF
+country: US
+organizer:
+  name: SavedByTheShell
+  website: null
+website: https://ctf.umasscybersec.org/
+description: UMassCTF is a capture-the-flag competition organised by SavedByTheShell. The archive contains 5 edition(s), from 2021 to 2026.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/598/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1282
+  url: https://ctftime.org/event/1282/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1561
+  url: https://ctftime.org/event/1561/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2287
+  url: https://ctftime.org/event/2287/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2653
+  url: https://ctftime.org/event/2653/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2937
+  url: https://ctftime.org/event/2937/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UMassCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
