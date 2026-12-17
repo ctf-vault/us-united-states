@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: paradigm-ctf-2022
+competition_id: paradigm-ctf
+year: 2022
+name: Paradigm 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-08-20'
+  end: '2022-08-22'
+statistics:
+  participant_count: 95
+  challenge_count: null
+references:
+- title: CTFtime event 1719
+  url: https://ctftime.org/event/1719/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Paradigm/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
