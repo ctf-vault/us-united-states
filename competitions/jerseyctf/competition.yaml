@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: jerseyctf
+name: JerseyCTF
+country: US
+organizer:
+  name: Highlander Hackers
+  website: https://computing.njit.edu/
+website: https://ctf.jerseyctf.com/
+description: JerseyCTF is a capture-the-flag competition organised by Highlander Hackers. The archive contains 4 edition(s), from 2022 to 2026.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/724/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1590
+  url: https://ctftime.org/event/1590/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2230
+  url: https://ctftime.org/event/2230/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2667
+  url: https://ctftime.org/event/2667/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3117
+  url: https://ctftime.org/event/3117/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/JerseyCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
