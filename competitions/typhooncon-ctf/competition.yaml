@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: typhooncon-ctf
+name: TyphoonCon
+country: US
+organizer:
+  name: SSD Secure Disclosure
+  website: null
+website: https://typhoonconctf-2023.ctfd.io/
+description: TyphoonCon is a capture-the-flag competition organised by SSD Secure Disclosure. The archive contains 3 edition(s), from 2021 to 2023.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/636/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1390
+  url: https://ctftime.org/event/1390/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1672
+  url: https://ctftime.org/event/1672/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1997
+  url: https://ctftime.org/event/1997/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TyphoonCon
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: typhooncon-ctf-2023
+competition_id: typhooncon-ctf
+year: 2023
+name: TyphoonCon 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-06-12'
+  end: '2023-06-14'
+statistics:
+  participant_count: 40
+  challenge_count: null
+references:
+- title: CTFtime event 1997
+  url: https://ctftime.org/event/1997/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TyphoonCon/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
