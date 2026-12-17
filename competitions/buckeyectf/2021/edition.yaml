@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: buckeyectf-2021
+competition_id: buckeyectf
+year: 2021
+name: BuckeyeCTF 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-10-23'
+  end: '2021-10-25'
+statistics:
+  participant_count: 83
+  challenge_count: null
+references:
+- title: CTFtime event 1434
+  url: https://ctftime.org/event/1434/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BuckeyeCTF/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

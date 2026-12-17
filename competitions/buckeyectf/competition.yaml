@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: buckeyectf
+name: BuckeyeCTF
+country: US
+organizer:
+  name: Buckeye Bureau of BOF
+  website: https://www.osu.edu/
+website: https://ctf.osucyber.club/
+description: BuckeyeCTF is a capture-the-flag competition organised by Buckeye Bureau of BOF. The archive contains 5 edition(s), from 2021 to 2025.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/667/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1434
+  url: https://ctftime.org/event/1434/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1740
+  url: https://ctftime.org/event/1740/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2074
+  url: https://ctftime.org/event/2074/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2449
+  url: https://ctftime.org/event/2449/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2883
+  url: https://ctftime.org/event/2883/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BuckeyeCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
