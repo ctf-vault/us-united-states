@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: cyberyoddha-ctf
+name: CyberYoddha
+country: US
+organizer:
+  name: CyberYoddha
+  website: null
+website: https://cyberyoddha.baycyber.net/
+description: CyberYoddha is a capture-the-flag competition organised by CyberYoddha. The archive contains 1 edition(s), from 2020 to 2020.
+metadata:
+  established_year: 2020
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/542/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1169
+  url: https://ctftime.org/event/1169/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CyberYoddha
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
