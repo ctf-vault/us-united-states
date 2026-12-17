@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: bkctf
+name: BKCTF
+country: US
+organizer:
+  name: Batman's Kitchen
+  website: null
+website: https://ctf.batmans.kitchen/
+description: BKCTF is a capture-the-flag competition organised by Batman's Kitchen. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1495/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3098
+  url: https://ctftime.org/event/3098/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BKCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
