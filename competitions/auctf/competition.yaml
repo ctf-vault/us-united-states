@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: auctf
+name: AUCTF
+country: US
+organizer:
+  name: AUEHC
+  website: null
+website: https://ctf.auburn.edu/
+description: AUCTF is a capture-the-flag competition organised by AUEHC. The archive contains 1 edition(s), from 2020 to 2020.
+metadata:
+  established_year: 2020
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/425/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1020
+  url: https://ctftime.org/event/1020/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/AUCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: auctf-2020
+competition_id: auctf
+year: 2020
+name: AUCTF 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-04-03'
+  end: '2020-04-06'
+statistics:
+  participant_count: 203
+  challenge_count: null
+references:
+- title: CTFtime event 1020
+  url: https://ctftime.org/event/1020/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/AUCTF/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
