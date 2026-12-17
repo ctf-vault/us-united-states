@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: rstcon-ctf-2026
+competition_id: rstcon-ctf
+year: 2026
+name: RSTCON 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-10-23'
+  end: '2026-10-25'
+statistics:
+  participant_count: 103
+  challenge_count: null
+references:
+- title: CTFtime event 3377
+  url: https://ctftime.org/event/3377/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RSTCON/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
