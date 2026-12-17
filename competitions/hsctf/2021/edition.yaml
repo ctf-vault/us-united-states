@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: hsctf-2021
+competition_id: hsctf
+year: 2021
+name: HSCTF 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-06-14'
+  end: '2021-06-19'
+statistics:
+  participant_count: 143
+  challenge_count: null
+references:
+- title: CTFtime event 1264
+  url: https://ctftime.org/event/1264/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HSCTF/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

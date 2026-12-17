@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: hsctf-2023
+competition_id: hsctf
+year: 2023
+name: HSCTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-06-03'
+  end: '2023-06-08'
+statistics:
+  participant_count: 42
+  challenge_count: null
+references:
+- title: CTFtime event 1984
+  url: https://ctftime.org/event/1984/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HSCTF/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

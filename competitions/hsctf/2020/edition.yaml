@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: hsctf-2020
+competition_id: hsctf
+year: 2020
+name: HSCTF 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-06-01'
+  end: '2020-06-06'
+statistics:
+  participant_count: 177
+  challenge_count: null
+references:
+- title: CTFtime event 939
+  url: https://ctftime.org/event/939/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HSCTF/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: hsctf
+name: HSCTF
+country: US
+organizer:
+  name: HSN CS Club
+  website: null
+website: https://ctf.hsctf.com/
+description: HSCTF is a capture-the-flag competition organised by HSN CS Club. The archive contains 5 edition(s), from 2019 to 2023.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/136/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 821
+  url: https://ctftime.org/event/821/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 939
+  url: https://ctftime.org/event/939/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1264
+  url: https://ctftime.org/event/1264/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1627
+  url: https://ctftime.org/event/1627/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1984
+  url: https://ctftime.org/event/1984/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HSCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
