@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: l3akctf-2025-main-mobile-004
+name: PricelessL3ak
+slug: 004-pricelessl3ak
+original_name: PricelessL3ak
+competition_id: l3akctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: mobile
+original_category: mobile
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/L3akCTF/2025/mobile/PricelessL3ak
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

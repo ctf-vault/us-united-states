@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: l3akctf
+name: L3akCTF
+country: US
+organizer:
+  name: L3ak
+  website: null
+website: https://ctf.l3ak.team/
+description: L3akCTF is a capture-the-flag competition organised by L3ak. The archive contains 3 edition(s), from 2024 to 2026.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1077/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2322
+  url: https://ctftime.org/event/2322/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2629
+  url: https://ctftime.org/event/2629/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3061
+  url: https://ctftime.org/event/3061/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/L3akCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
