@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: k3rn3lctf-2021
+competition_id: k3rn3lctf
+year: 2021
+name: K3RN3LCTF 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-11-12'
+  end: '2021-11-14'
+statistics:
+  participant_count: 125
+  challenge_count: null
+references:
+- title: CTFtime event 1438
+  url: https://ctftime.org/event/1438/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/K3RN3LCTF/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
