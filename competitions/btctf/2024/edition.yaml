@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: btctf-2024
+competition_id: btctf
+year: 2024
+name: BTCTF 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-05-24'
+  end: '2024-05-26'
+statistics:
+  participant_count: 32
+  challenge_count: null
+references:
+- title: CTFtime event 2340
+  url: https://ctftime.org/event/2340/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BTCTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
