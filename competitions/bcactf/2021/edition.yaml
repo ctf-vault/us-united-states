@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: bcactf-2021
+competition_id: bcactf
+year: 2021
+name: BCACTF 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-06-11'
+  end: '2021-06-14'
+statistics:
+  participant_count: 73
+  challenge_count: null
+references:
+- title: CTFtime event 1369
+  url: https://ctftime.org/event/1369/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BCACTF/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

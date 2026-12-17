@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: bcactf-2024
+competition_id: bcactf
+year: 2024
+name: BCACTF 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-06-07'
+  end: '2024-06-10'
+statistics:
+  participant_count: 141
+  challenge_count: null
+references:
+- title: CTFtime event 2274
+  url: https://ctftime.org/event/2274/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BCACTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

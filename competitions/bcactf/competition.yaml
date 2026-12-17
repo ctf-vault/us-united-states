@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: bcactf
+name: BCACTF
+country: US
+organizer:
+  name: BCACTF
+  website: https://bcts.bergen.org/index.php/2016-05-10-17-30-50/bcts-campuses
+website: https://www.bcactf.com/
+description: BCACTF is a capture-the-flag competition organised by BCACTF. The archive contains 5 edition(s), from 2021 to 2025.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/325/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1369
+  url: https://ctftime.org/event/1369/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1602
+  url: https://ctftime.org/event/1602/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1941
+  url: https://ctftime.org/event/1941/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2274
+  url: https://ctftime.org/event/2274/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2836
+  url: https://ctftime.org/event/2836/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BCACTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

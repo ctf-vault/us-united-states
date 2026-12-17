@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: bcactf
+edition_year: 2025
+division_id: null
+name: Main
+original_name: '2025'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2025-06-21'
+  end: '2025-06-24'
+statistics:
+  challenge_count: 56
+  participant_count: null
+references:
+- title: CTFtime event 2836
+  url: https://ctftime.org/event/2836/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BCACTF/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null
