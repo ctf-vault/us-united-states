@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: hackpack-ctf
+name: HackPack
+country: US
+organizer:
+  name: hackpack
+  website: https://hackpack.club/
+website: https://hackpack.club/ctf2024/
+description: HackPack is a capture-the-flag competition organised by hackpack. The archive contains 5 edition(s), from 2020 to 2024.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/443/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1036
+  url: https://ctftime.org/event/1036/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1307
+  url: https://ctftime.org/event/1307/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1620
+  url: https://ctftime.org/event/1620/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1893
+  url: https://ctftime.org/event/1893/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2333
+  url: https://ctftime.org/event/2333/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HackPack
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
