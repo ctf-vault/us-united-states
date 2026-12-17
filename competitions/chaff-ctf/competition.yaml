@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: chaff-ctf
+name: Chaff
+country: US
+organizer:
+  name: NYU MESS Lab
+  website: https://www.nyu.edu/
+website: https://chaffctf.com/
+description: Chaff is a capture-the-flag competition organised by NYU MESS Lab. The archive contains 1 edition(s), from 2021 to 2021.
+metadata:
+  established_year: 2021
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/674/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1445
+  url: https://ctftime.org/event/1445/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Chaff
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
