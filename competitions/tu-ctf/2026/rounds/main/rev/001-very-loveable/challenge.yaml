@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: tu-ctf-2026-main-rev-001
+name: Very_Loveable
+slug: 001-very-loveable
+original_name: Very_Loveable
+competition_id: tu-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: rev
+original_category: rev
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 8afe57c5a4d6eef11b5b706998a0a70444cfde11
+  original_path: ctfs/TUCTF/2026/rev/Very_Loveable
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

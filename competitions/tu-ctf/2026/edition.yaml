@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: tu-ctf-2026
+competition_id: tu-ctf
+year: 2026
+name: TUCTF 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-12-04'
+  end: '2026-12-06'
+statistics:
+  participant_count: 174
+  challenge_count: null
+references:
+- title: CTFtime event 3518
+  url: https://ctftime.org/event/3518/
+  type: third_party_archive
+  accessed: '2026-12-09'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TUCTF/2026
+  type: third_party_archive
+  accessed: '2026-12-09'
+challenge_materials_imported: true
+notes: null

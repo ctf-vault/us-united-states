@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: tu-ctf-2026-main-misc-001
+name: Dadnuvo
+slug: 001-dadnuvo
+original_name: Dadnuvo
+competition_id: tu-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: misc
+original_category: misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 8afe57c5a4d6eef11b5b706998a0a70444cfde11
+  original_path: ctfs/TUCTF/2026/misc/Dadnuvo
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

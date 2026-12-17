@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: tu-ctf-2023-main-forensics-002
+name: State_of_the_Git
+slug: 002-state-of-the-git
+original_name: State_of_the_Git
+competition_id: tu-ctf
+edition_year: 2023
+division_id: null
+round_id: main
+category: forensics
+original_category: forensic
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/TU/2023/forensic/State_of_the_Git
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null
