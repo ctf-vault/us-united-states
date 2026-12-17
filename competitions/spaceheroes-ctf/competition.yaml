@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: spaceheroes-ctf
+name: SpaceHeroes
+country: US
+organizer:
+  name: FITSEC
+  website: https://www.fit.edu/
+website: https://spaceheroes.ctfd.io/
+description: SpaceHeroes is a capture-the-flag competition organised by FITSEC. The archive contains 3 edition(s), from 2022 to 2024.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/728/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1567
+  url: https://ctftime.org/event/1567/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1856
+  url: https://ctftime.org/event/1856/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2254
+  url: https://ctftime.org/event/2254/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SpaceHeroes
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
