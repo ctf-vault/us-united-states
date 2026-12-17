@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: umdctf
+edition_year: 2024
+division_id: open
+name: Main
+original_name: '2024'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2024-04-26'
+  end: '2024-04-28'
+statistics:
+  challenge_count: 36
+  participant_count: 93
+references:
+- title: CTFtime event 2323
+  url: https://ctftime.org/event/2323/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UMDCTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: Shared round; a copy is stored under each division and statistics are edition-wide.

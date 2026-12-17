@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: umdctf
+name: UMDCTF
+country: US
+organizer:
+  name: UMDCSEC
+  website: https://www.umd.edu/
+website: https://umdctf.io/
+description: UMDCTF is a capture-the-flag competition organised by UMDCSEC. The archive contains 6 edition(s), from 2020 to 2026.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/444/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1040
+  url: https://ctftime.org/event/1040/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1288
+  url: https://ctftime.org/event/1288/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1593
+  url: https://ctftime.org/event/1593/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1949
+  url: https://ctftime.org/event/1949/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2323
+  url: https://ctftime.org/event/2323/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3056
+  url: https://ctftime.org/event/3056/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UMDCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

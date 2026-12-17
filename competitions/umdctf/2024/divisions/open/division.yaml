@@ -1,0 +1,9 @@
+schema_version: '1.0'
+id: open
+name: Open
+original_name: open
+competition_id: umdctf
+edition_year: 2024
+description: Open player division.
+verification: verified
+notes: null
