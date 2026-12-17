@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: cyberheroines-ctf
+name: CyberHeroines
+country: US
+organizer:
+  name: FITSEC
+  website: https://www.fit.edu/
+website: https://spaceheroes.ctfd.io/
+description: CyberHeroines is a capture-the-flag competition organised by FITSEC. The archive contains 1 edition(s), from 2023 to 2023.
+metadata:
+  established_year: 2023
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/728/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1856
+  url: https://ctftime.org/event/1856/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CyberHeroines
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
