@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: nahamcon-ctf-2024
+competition_id: nahamcon-ctf
+year: 2024
+name: NahamCon 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-05-23'
+  end: '2024-05-25'
+statistics:
+  participant_count: 228
+  challenge_count: null
+references:
+- title: CTFtime event 2364
+  url: https://ctftime.org/event/2364/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/NahamCon/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

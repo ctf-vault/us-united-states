@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: nahamcon-ctf-2023
+competition_id: nahamcon-ctf
+year: 2023
+name: NahamCon 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-06-15'
+  end: '2023-06-15'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime event 2023
+  url: https://ctftime.org/event/2023/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/NahamCon/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
