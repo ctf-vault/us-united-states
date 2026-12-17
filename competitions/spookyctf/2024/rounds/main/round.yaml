@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: spookyctf
+edition_year: 2024
+division_id: null
+name: Main
+original_name: '2024'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2024-10-25'
+  end: '2024-10-27'
+statistics:
+  challenge_count: 34
+  participant_count: 147
+references:
+- title: CTFtime event 2516
+  url: https://ctftime.org/event/2516/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SpookyCTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null
