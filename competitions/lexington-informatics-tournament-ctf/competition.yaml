@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: lexington-informatics-tournament-ctf
+name: LexingtonInformaticsTournament
+country: US
+organizer:
+  name: LIT CTF
+  website: null
+website: https://lit.lhsmathcs.org/
+description: LexingtonInformaticsTournament is a capture-the-flag competition organised by LIT CTF. The archive contains 6 edition(s), from 2021 to 2026.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/646/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1398
+  url: https://ctftime.org/event/1398/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1694
+  url: https://ctftime.org/event/1694/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2052
+  url: https://ctftime.org/event/2052/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2444
+  url: https://ctftime.org/event/2444/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2890
+  url: https://ctftime.org/event/2890/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3373
+  url: https://ctftime.org/event/3373/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LexingtonInformaticsTournament
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

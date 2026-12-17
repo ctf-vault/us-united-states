@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: lexington-informatics-tournament-ctf-2023
+competition_id: lexington-informatics-tournament-ctf
+year: 2023
+name: LexingtonInformaticsTournament 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-08-05'
+  end: '2023-08-08'
+statistics:
+  participant_count: 56
+  challenge_count: null
+references:
+- title: CTFtime event 2052
+  url: https://ctftime.org/event/2052/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LexingtonInformaticsTournament/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: lexington-informatics-tournament-ctf-2024
+competition_id: lexington-informatics-tournament-ctf
+year: 2024
+name: LexingtonInformaticsTournament 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-08-10'
+  end: '2024-08-13'
+statistics:
+  participant_count: 126
+  challenge_count: null
+references:
+- title: CTFtime event 2444
+  url: https://ctftime.org/event/2444/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LexingtonInformaticsTournament/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
