@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: dicectf
+name: DiceCTF
+country: US
+organizer:
+  name: DiceGang
+  website: null
+website: https://ctf.dicega.ng/
+description: DiceCTF is a capture-the-flag competition organised by DiceGang. The archive contains 6 edition(s), from 2021 to 2026.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/568/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1236
+  url: https://ctftime.org/event/1236/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1541
+  url: https://ctftime.org/event/1541/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1838
+  url: https://ctftime.org/event/1838/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2217
+  url: https://ctftime.org/event/2217/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2617
+  url: https://ctftime.org/event/2617/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3110
+  url: https://ctftime.org/event/3110/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DiceCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: dicectf-2023
+competition_id: dicectf
+year: 2023
+name: DiceCTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-02-03'
+  end: '2023-02-05'
+statistics:
+  participant_count: 265
+  challenge_count: null
+references:
+- title: CTFtime event 1838
+  url: https://ctftime.org/event/1838/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DiceCTF/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

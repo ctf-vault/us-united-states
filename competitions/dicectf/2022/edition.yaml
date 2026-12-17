@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: dicectf-2022
+competition_id: dicectf
+year: 2022
+name: DiceCTF 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-02-04'
+  end: '2022-02-06'
+statistics:
+  participant_count: 318
+  challenge_count: null
+references:
+- title: CTFtime event 1541
+  url: https://ctftime.org/event/1541/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DiceCTF/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
