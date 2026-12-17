@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: wectf
+name: WeCTF
+country: US
+organizer:
+  name: by7ch
+  website: http://cs595g.lockshaw.io/
+website: https://22.wectf.io/
+description: WeCTF is a capture-the-flag competition organised by by7ch. The archive contains 2 edition(s), from 2021 to 2022.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/447/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1231
+  url: https://ctftime.org/event/1231/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1546
+  url: https://ctftime.org/event/1546/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WeCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
