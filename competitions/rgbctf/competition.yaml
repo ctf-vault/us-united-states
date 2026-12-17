@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: rgbctf
+name: rgbCTF
+country: US
+organizer:
+  name: RGBsec
+  website: null
+website: https://ctf.rgbsec.xyz/home
+description: rgbCTF is a capture-the-flag competition organised by RGBsec. The archive contains 1 edition(s), from 2020 to 2020.
+metadata:
+  established_year: 2020
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/446/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1042
+  url: https://ctftime.org/event/1042/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/rgbCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
