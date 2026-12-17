@@ -1,0 +1,58 @@
+schema_version: '1.0'
+id: googlectf
+name: Google CTF
+country: US
+organizer:
+  name: Google CTF
+  website: null
+website: https://g.co/ctf
+description: Google CTF is a capture-the-flag competition organised by Google CTF. The archive contains 8 edition(s), from 2018 to 2025.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/141/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 623
+  url: https://ctftime.org/event/623/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 809
+  url: https://ctftime.org/event/809/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1041
+  url: https://ctftime.org/event/1041/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1318
+  url: https://ctftime.org/event/1318/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1641
+  url: https://ctftime.org/event/1641/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1929
+  url: https://ctftime.org/event/1929/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2296
+  url: https://ctftime.org/event/2296/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2718
+  url: https://ctftime.org/event/2718/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GoogleCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: googlectf-2018
+competition_id: googlectf
+year: 2018
+name: Google CTF 2018
+status: completed
+verification: verified
+dates:
+  start: '2018-06-23'
+  end: '2018-06-24'
+statistics:
+  participant_count: 372
+  challenge_count: null
+references:
+- title: CTFtime event 623
+  url: https://ctftime.org/event/623/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GoogleCTF/2018/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
