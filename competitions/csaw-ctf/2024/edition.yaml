@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: csaw-ctf-2024
+competition_id: csaw-ctf
+year: 2024
+name: CSAW 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-09-06'
+  end: '2024-09-08'
+statistics:
+  participant_count: 278
+  challenge_count: null
+references:
+- title: CTFtime event 2398
+  url: https://ctftime.org/event/2398/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CSAW/2024/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

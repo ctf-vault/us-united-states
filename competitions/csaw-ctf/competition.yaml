@@ -1,0 +1,58 @@
+schema_version: '1.0'
+id: csaw-ctf
+name: CSAW
+country: US
+organizer:
+  name: NYUSEC
+  website: http://nyu.edu/
+website: https://ctf.csaw.io/
+description: CSAW is a capture-the-flag competition organised by NYUSEC. The archive contains 8 edition(s), from 2017 to 2024.
+metadata:
+  established_year: 2017
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/18/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 488
+  url: https://ctftime.org/event/488/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 633
+  url: https://ctftime.org/event/633/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 870
+  url: https://ctftime.org/event/870/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1079
+  url: https://ctftime.org/event/1079/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1315
+  url: https://ctftime.org/event/1315/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1613
+  url: https://ctftime.org/event/1613/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2087
+  url: https://ctftime.org/event/2087/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2398
+  url: https://ctftime.org/event/2398/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CSAW
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

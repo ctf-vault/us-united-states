@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: csaw-ctf
+edition_year: 2017
+division_id: null
+name: Qualifiers
+original_name: 2017 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2017-09-15'
+  end: '2017-09-17'
+statistics:
+  challenge_count: 3
+  participant_count: 126
+references:
+- title: CTFtime event 488
+  url: https://ctftime.org/event/488/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CSAW/2017/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

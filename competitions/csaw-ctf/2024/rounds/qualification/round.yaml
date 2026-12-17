@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: csaw-ctf
+edition_year: 2024
+division_id: null
+name: Qualifiers
+original_name: 2024 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2024-09-06'
+  end: '2024-09-08'
+statistics:
+  challenge_count: 21
+  participant_count: 278
+references:
+- title: CTFtime event 2398
+  url: https://ctftime.org/event/2398/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CSAW/2024/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

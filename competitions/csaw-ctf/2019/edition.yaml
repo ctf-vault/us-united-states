@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: csaw-ctf-2019
+competition_id: csaw-ctf
+year: 2019
+name: CSAW 2019
+status: completed
+verification: verified
+dates:
+  start: '2019-09-13'
+  end: '2019-09-15'
+statistics:
+  participant_count: 181
+  challenge_count: null
+references:
+- title: CTFtime event 870
+  url: https://ctftime.org/event/870/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CSAW/2019/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

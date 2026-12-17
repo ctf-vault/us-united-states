@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: csaw-ctf-2018
+competition_id: csaw-ctf
+year: 2018
+name: CSAW 2018
+status: completed
+verification: verified
+dates:
+  start: '2018-09-14'
+  end: '2018-09-16'
+statistics:
+  participant_count: 171
+  challenge_count: null
+references:
+- title: CTFtime event 633
+  url: https://ctftime.org/event/633/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CSAW/2018/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

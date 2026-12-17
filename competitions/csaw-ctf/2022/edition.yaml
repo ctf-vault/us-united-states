@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: csaw-ctf-2022
+competition_id: csaw-ctf
+year: 2022
+name: CSAW 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-09-09'
+  end: '2022-09-11'
+statistics:
+  participant_count: 187
+  challenge_count: null
+references:
+- title: CTFtime event 1613
+  url: https://ctftime.org/event/1613/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CSAW/2022/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

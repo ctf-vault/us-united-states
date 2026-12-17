@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: csaw-ctf
+edition_year: 2022
+division_id: null
+name: Qualifiers
+original_name: 2022 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2022-09-09'
+  end: '2022-09-11'
+statistics:
+  challenge_count: 16
+  participant_count: 187
+references:
+- title: CTFtime event 1613
+  url: https://ctftime.org/event/1613/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CSAW/2022/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

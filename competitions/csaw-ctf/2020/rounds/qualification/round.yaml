@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: csaw-ctf
+edition_year: 2020
+division_id: null
+name: Qualifiers
+original_name: 2020 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2020-09-11'
+  end: '2020-09-13'
+statistics:
+  challenge_count: 7
+  participant_count: 348
+references:
+- title: CTFtime event 1079
+  url: https://ctftime.org/event/1079/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CSAW/2020/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

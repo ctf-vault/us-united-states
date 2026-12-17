@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: csaw-ctf-2021
+competition_id: csaw-ctf
+year: 2021
+name: CSAW 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-09-10'
+  end: '2021-09-12'
+statistics:
+  participant_count: 230
+  challenge_count: null
+references:
+- title: CTFtime event 1315
+  url: https://ctftime.org/event/1315/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CSAW/2021/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
