@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: trellixhax-ctf
+name: TrellixHAX
+country: US
+organizer:
+  name: Trellix ATR
+  website: null
+website: https://hax.trellix.com/
+description: TrellixHAX is a capture-the-flag competition organised by Trellix ATR. The archive contains 1 edition(s), from 2023 to 2023.
+metadata:
+  established_year: 2023
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/741/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1882
+  url: https://ctftime.org/event/1882/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TrellixHAX
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
