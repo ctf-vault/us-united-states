@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: angstromctf
+name: angstromCTF
+country: US
+organizer:
+  name: ångstromCTF Organizers
+  website: null
+website: https://angstromctf.com/
+description: angstromCTF is a capture-the-flag competition organised by ångstromCTF Organizers. The archive contains 7 edition(s), from 2018 to 2024.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/146/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 577
+  url: https://ctftime.org/event/577/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 774
+  url: https://ctftime.org/event/774/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 982
+  url: https://ctftime.org/event/982/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1265
+  url: https://ctftime.org/event/1265/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1588
+  url: https://ctftime.org/event/1588/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1859
+  url: https://ctftime.org/event/1859/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2375
+  url: https://ctftime.org/event/2375/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/angstromCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
