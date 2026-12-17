@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: springforwardctf
+name: SpringForwardCTF
+country: US
+organizer:
+  name: G1tc_Gu4rdians
+  website: https://njit.edu/
+website: https://springforward.ctfd.io/
+description: SpringForwardCTF is a capture-the-flag competition organised by G1tc_Gu4rdians. The archive contains 2 edition(s), from 2023 to 2024.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/724/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1927
+  url: https://ctftime.org/event/1927/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2348
+  url: https://ctftime.org/event/2348/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SpringForwardCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
