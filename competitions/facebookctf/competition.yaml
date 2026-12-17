@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: facebookctf
+name: Facebook
+country: US
+organizer:
+  name: Facebook CTF
+  website: null
+website: http://www.fbctf.com/
+description: Facebook is a capture-the-flag competition organised by Facebook CTF. The archive contains 1 edition(s), from 2019 to 2019.
+metadata:
+  established_year: 2019
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/300/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 781
+  url: https://ctftime.org/event/781/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/FacebookCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
