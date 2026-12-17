@@ -1,0 +1,58 @@
+schema_version: '1.0'
+id: sunshinectf
+name: SunshineCTF
+country: US
+organizer:
+  name: Knightsec
+  website: http://ucf.edu/
+website: https://sunshinectf.org/
+description: SunshineCTF is a capture-the-flag competition organised by Knightsec. The archive contains 8 edition(s), from 2019 to 2026.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/137/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 767
+  url: https://ctftime.org/event/767/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 992
+  url: https://ctftime.org/event/992/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1441
+  url: https://ctftime.org/event/1441/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1629
+  url: https://ctftime.org/event/1629/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2079
+  url: https://ctftime.org/event/2079/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2485
+  url: https://ctftime.org/event/2485/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2863
+  url: https://ctftime.org/event/2863/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3399
+  url: https://ctftime.org/event/3399/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SunshineCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

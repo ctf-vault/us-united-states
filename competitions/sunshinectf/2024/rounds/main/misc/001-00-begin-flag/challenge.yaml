@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: sunshinectf-2024-main-misc-001
+name: 00_BEGIN_FLAG
+slug: 001-00-begin-flag
+original_name: 00_BEGIN_FLAG
+competition_id: sunshinectf
+edition_year: 2024
+division_id: null
+round_id: main
+category: misc
+original_category: misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/SunshineCTF/2024/misc/00_BEGIN_FLAG
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null
