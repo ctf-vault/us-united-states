@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: metactf
+edition_year: 2025
+division_id: null
+name: Main
+original_name: '2025'
+sequence: 1
+type: other
+delivery: unknown
+description: null
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: 10
+  participant_count: null
+references:
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MetaCTF/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: needs_scope_review
+notes: null

@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: metactf
+name: MetaCTF
+country: US
+organizer:
+  name: MetaCTF
+  website: null
+website: https://metactf.com/cybergames
+description: MetaCTF is a capture-the-flag competition organised by MetaCTF. The archive contains 3 edition(s), from 2020 to 2025.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/500/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1106
+  url: https://ctftime.org/event/1106/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1476
+  url: https://ctftime.org/event/1476/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MetaCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
