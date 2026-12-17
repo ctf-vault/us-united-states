@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: spartanctf-2024
+competition_id: spartanctf
+year: 2024
+name: SpartanCTF 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-04-17'
+  end: '2024-04-22'
+statistics:
+  participant_count: 87
+  challenge_count: null
+references:
+- title: CTFtime event 2313
+  url: https://ctftime.org/event/2313/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SpartanCTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
