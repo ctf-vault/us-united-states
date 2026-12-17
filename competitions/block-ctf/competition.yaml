@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: block-ctf
+name: Block
+country: US
+organizer:
+  name: Square
+  website: null
+website: https://2024.blockctf.com/
+description: Block is a capture-the-flag competition organised by Square. The archive contains 5 edition(s), from 2020 to 2024.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/218/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1174
+  url: https://ctftime.org/event/1174/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1496
+  url: https://ctftime.org/event/1496/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1756
+  url: https://ctftime.org/event/1756/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2111
+  url: https://ctftime.org/event/2111/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2517
+  url: https://ctftime.org/event/2517/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Block
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
