@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: appsecvillage-ctf
+edition_year: 2020
+division_id: null
+name: Main
+original_name: '2020'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2020-08-07'
+  end: '2020-08-09'
+statistics:
+  challenge_count: 2
+  participant_count: null
+references:
+- title: CTFtime event 1110
+  url: https://ctftime.org/event/1110/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/AppSecVillage/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null
