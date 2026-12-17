@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: sandiego-ctf-2024-main-rev-003
+name: super_speedy_decoder
+slug: 003-super-speedy-decoder
+original_name: super_speedy_decoder
+competition_id: sandiego-ctf
+edition_year: 2024
+division_id: null
+round_id: main
+category: rev
+original_category: rev
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/SanDiego/2024/rev/super_speedy_decoder
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null
