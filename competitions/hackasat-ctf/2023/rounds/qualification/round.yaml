@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: hackasat-ctf
+edition_year: 2023
+division_id: null
+name: Qualifiers
+original_name: '2023'
+sequence: 1
+type: qualification
+delivery: onsite
+description: null
+dates:
+  start: '2023-04-01'
+  end: '2023-04-02'
+statistics:
+  challenge_count: 15
+  participant_count: 61
+references:
+- title: CTFtime event 1837
+  url: https://ctftime.org/event/1837/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HackASat/2023/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

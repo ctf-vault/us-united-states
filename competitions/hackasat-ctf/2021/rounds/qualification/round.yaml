@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: hackasat-ctf
+edition_year: 2021
+division_id: null
+name: Qualifiers
+original_name: '2021'
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2021-06-26'
+  end: '2021-06-27'
+statistics:
+  challenge_count: 13
+  participant_count: 118
+references:
+- title: CTFtime event 1365
+  url: https://ctftime.org/event/1365/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HackASat/2021/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

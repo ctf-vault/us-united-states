@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: hackasat-ctf-2021
+competition_id: hackasat-ctf
+year: 2021
+name: HackASat 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-06-26'
+  end: '2021-06-27'
+statistics:
+  participant_count: 118
+  challenge_count: null
+references:
+- title: CTFtime event 1365
+  url: https://ctftime.org/event/1365/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HackASat/2021/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
