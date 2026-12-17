@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: bsidessf-ctf-2022
+competition_id: bsidessf-ctf
+year: 2022
+name: BSidesSF 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-06-04'
+  end: '2022-06-06'
+statistics:
+  participant_count: 25
+  challenge_count: null
+references:
+- title: CTFtime event 1666
+  url: https://ctftime.org/event/1666/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BSidesSF/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

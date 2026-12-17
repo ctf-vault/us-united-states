@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: bsidessf-ctf
+name: BSidesSF
+country: US
+organizer:
+  name: BSidesSF
+  website: null
+website: https://ctf.bsidessf.net/
+description: BSidesSF is a capture-the-flag competition organised by BSidesSF. The archive contains 7 edition(s), from 2019 to 2026.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/252/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 753
+  url: https://ctftime.org/event/753/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 977
+  url: https://ctftime.org/event/977/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1299
+  url: https://ctftime.org/event/1299/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1666
+  url: https://ctftime.org/event/1666/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1932
+  url: https://ctftime.org/event/1932/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2357
+  url: https://ctftime.org/event/2357/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3108
+  url: https://ctftime.org/event/3108/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BSidesSF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

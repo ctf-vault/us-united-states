@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: bsidessf-ctf-2019
+competition_id: bsidessf-ctf
+year: 2019
+name: BSidesSF 2019
+status: completed
+verification: verified
+dates:
+  start: '2019-03-03'
+  end: '2019-03-05'
+statistics:
+  participant_count: 94
+  challenge_count: null
+references:
+- title: CTFtime event 753
+  url: https://ctftime.org/event/753/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BSidesSF/2019
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

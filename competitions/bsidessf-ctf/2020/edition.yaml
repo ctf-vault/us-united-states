@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: bsidessf-ctf-2020
+competition_id: bsidessf-ctf
+year: 2020
+name: BSidesSF 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-02-23'
+  end: '2020-02-25'
+statistics:
+  participant_count: 59
+  challenge_count: null
+references:
+- title: CTFtime event 977
+  url: https://ctftime.org/event/977/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BSidesSF/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
