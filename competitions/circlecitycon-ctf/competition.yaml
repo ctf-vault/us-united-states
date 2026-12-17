@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: circlecitycon-ctf
+name: CircleCityCon
+country: US
+organizer:
+  name: b01lers
+  website: http://www.cs.purdue.edu/
+website: https://ctf.circlecitycon.com/
+description: CircleCityCon is a capture-the-flag competition organised by b01lers. The archive contains 1 edition(s), from 2021 to 2021.
+metadata:
+  established_year: 2021
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/610/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1350
+  url: https://ctftime.org/event/1350/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CircleCityCon
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

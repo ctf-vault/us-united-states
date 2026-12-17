@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: circlecitycon-ctf-2021-main-crypto-004
+name: No_Stone_Left_Unturned
+slug: 004-no-stone-left-unturned
+original_name: No_Stone_Left_Unturned
+competition_id: circlecitycon-ctf
+edition_year: 2021
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/CircleCityCon/2021/crypto/No_Stone_Left_Unturned
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

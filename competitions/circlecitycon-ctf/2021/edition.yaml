@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: circlecitycon-ctf-2021
+competition_id: circlecitycon-ctf
+year: 2021
+name: CircleCityCon 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-06-11'
+  end: '2021-06-13'
+statistics:
+  participant_count: 54
+  challenge_count: null
+references:
+- title: CTFtime event 1350
+  url: https://ctftime.org/event/1350/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CircleCityCon/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
