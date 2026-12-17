@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: glsc-ctf
+name: Great Lakes Security Conference
+country: US
+organizer:
+  name: RedTeam@MTU
+  website: https://www.mtu.edu/
+website: https://ctf.glsc.tech/
+description: Great Lakes Security Conference is a capture-the-flag competition organised by RedTeam@MTU. The archive contains 1 edition(s), from 2021 to 2021.
+metadata:
+  established_year: 2021
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/616/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1341
+  url: https://ctftime.org/event/1341/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GLSC
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
