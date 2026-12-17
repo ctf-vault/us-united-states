@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: ictf-2018
+competition_id: ictf
+year: 2018
+name: UCSB iCTF 2018
+status: completed
+verification: verified
+dates:
+  start: '2018-03-16'
+  end: '2018-03-17'
+statistics:
+  participant_count: 96
+  challenge_count: null
+references:
+- title: CTFtime event 567
+  url: https://ctftime.org/event/567/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/iCTF/2018
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
