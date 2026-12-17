@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: tjctf-2020
+competition_id: tjctf
+year: 2020
+name: TJCTF 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-05-22'
+  end: '2020-05-26'
+statistics:
+  participant_count: 221
+  challenge_count: null
+references:
+- title: CTFtime event 928
+  url: https://ctftime.org/event/928/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TJCTF/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
