@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: ritsec-ctf-2021-main-stego-001
+name: The_Lost_Photo_of_Freg
+slug: 001-the-lost-photo-of-freg
+original_name: The_Lost_Photo_of_Freg
+competition_id: ritsec-ctf
+edition_year: 2021
+division_id: null
+round_id: main
+category: stego
+original_category: stego
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/RITSEC/2021/stego/The_Lost_Photo_of_Freg
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

@@ -1,0 +1,58 @@
+schema_version: '1.0'
+id: ritsec-ctf
+name: RITSEC
+country: US
+organizer:
+  name: TeamContagion
+  website: https://www.ritsec.club/
+website: https://ctfd.ritsec.club/
+description: RITSEC is a capture-the-flag competition organised by TeamContagion. The archive contains 8 edition(s), from 2018 to 2026.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/170/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 682
+  url: https://ctftime.org/event/682/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 898
+  url: https://ctftime.org/event/898/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1309
+  url: https://ctftime.org/event/1309/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1558
+  url: https://ctftime.org/event/1558/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1860
+  url: https://ctftime.org/event/1860/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2291
+  url: https://ctftime.org/event/2291/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2673
+  url: https://ctftime.org/event/2673/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3096
+  url: https://ctftime.org/event/3096/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RITSEC
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

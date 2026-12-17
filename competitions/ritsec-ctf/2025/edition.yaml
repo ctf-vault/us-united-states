@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: ritsec-ctf-2025
+competition_id: ritsec-ctf
+year: 2025
+name: RITSEC 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-03-21'
+  end: '2025-03-23'
+statistics:
+  participant_count: 43
+  challenge_count: null
+references:
+- title: CTFtime event 2673
+  url: https://ctftime.org/event/2673/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RITSEC/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

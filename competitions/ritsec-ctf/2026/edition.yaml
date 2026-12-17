@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: ritsec-ctf-2026
+competition_id: ritsec-ctf
+year: 2026
+name: RITSEC 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-04-03'
+  end: '2026-04-05'
+statistics:
+  participant_count: 123
+  challenge_count: null
+references:
+- title: CTFtime event 3096
+  url: https://ctftime.org/event/3096/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RITSEC/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
