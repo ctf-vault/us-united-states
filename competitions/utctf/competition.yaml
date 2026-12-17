@@ -1,0 +1,58 @@
+schema_version: '1.0'
+id: utctf
+name: UTCTF
+country: US
+organizer:
+  name: hhh_
+  website: https://www.utexas.edu/
+website: https://utctf.live/
+description: UTCTF is a capture-the-flag competition organised by hhh_. The archive contains 8 edition(s), from 2019 to 2026.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/281/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 757
+  url: https://ctftime.org/event/757/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 929
+  url: https://ctftime.org/event/929/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1177
+  url: https://ctftime.org/event/1177/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1582
+  url: https://ctftime.org/event/1582/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1919
+  url: https://ctftime.org/event/1919/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2302
+  url: https://ctftime.org/event/2302/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2641
+  url: https://ctftime.org/event/2641/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3133
+  url: https://ctftime.org/event/3133/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UTCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

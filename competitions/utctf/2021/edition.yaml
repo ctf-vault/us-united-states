@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: utctf-2021
+competition_id: utctf
+year: 2021
+name: UTCTF 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-03-13'
+  end: '2021-03-15'
+statistics:
+  participant_count: 130
+  challenge_count: null
+references:
+- title: CTFtime event 1177
+  url: https://ctftime.org/event/1177/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UTCTF/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

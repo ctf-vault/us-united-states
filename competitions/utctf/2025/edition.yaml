@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: utctf-2025
+competition_id: utctf
+year: 2025
+name: UTCTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-03-14'
+  end: '2025-03-16'
+statistics:
+  participant_count: 267
+  challenge_count: null
+references:
+- title: CTFtime event 2641
+  url: https://ctftime.org/event/2641/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UTCTF/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
