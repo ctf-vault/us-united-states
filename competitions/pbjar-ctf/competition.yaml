@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: pbjar-ctf
+name: PBjar
+country: US
+organizer:
+  name: PeanutButter.jar
+  website: null
+website: https://ctf.pbjar.net/
+description: PBjar is a capture-the-flag competition organised by PeanutButter.jar. The archive contains 1 edition(s), from 2021 to 2021.
+metadata:
+  established_year: 2021
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/665/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1430
+  url: https://ctftime.org/event/1430/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/PBjar
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
