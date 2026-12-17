@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: tenable-ctf
+name: Tenable
+country: US
+organizer:
+  name: TenableCTF
+  website: null
+website: https://tenable.ctfd.io/
+description: Tenable is a capture-the-flag competition organised by TenableCTF. The archive contains 2 edition(s), from 2021 to 2022.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/583/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1266
+  url: https://ctftime.org/event/1266/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1668
+  url: https://ctftime.org/event/1668/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Tenable
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
