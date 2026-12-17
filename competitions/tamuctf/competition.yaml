@@ -1,0 +1,62 @@
+schema_version: '1.0'
+id: tamuctf
+name: TAMUctf
+country: US
+organizer:
+  name: TAMUctf
+  website: https://www.tamu.edu/
+website: https://tamuctf.com/
+description: TAMUctf is a capture-the-flag competition organised by TAMUctf. The archive contains 9 edition(s), from 2018 to 2026.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/198/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 559
+  url: https://ctftime.org/event/559/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 740
+  url: https://ctftime.org/event/740/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1009
+  url: https://ctftime.org/event/1009/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1320
+  url: https://ctftime.org/event/1320/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1557
+  url: https://ctftime.org/event/1557/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1914
+  url: https://ctftime.org/event/1914/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2238
+  url: https://ctftime.org/event/2238/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2681
+  url: https://ctftime.org/event/2681/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3095
+  url: https://ctftime.org/event/3095/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TAMUctf
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
