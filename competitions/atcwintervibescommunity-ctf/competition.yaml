@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: atcwintervibescommunity-ctf
+name: ATC Winter Vibes Community CTF
+country: US
+organizer:
+  name: ATC CTF Team
+  website: null
+website: https://atcwintervibesctf.com/
+description: ATC Winter Vibes Community CTF is a capture-the-flag competition organised by ATC CTF Team. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1254/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3068
+  url: https://ctftime.org/event/3068/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ATCWinterVibesCommunity
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
