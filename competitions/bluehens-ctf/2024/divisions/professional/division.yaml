@@ -1,0 +1,9 @@
+schema_version: '1.0'
+id: professional
+name: Professional
+original_name: Professional
+competition_id: bluehens-ctf
+edition_year: 2024
+description: Separate scoring bucket for professional teams.
+verification: verified
+notes: null

@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: bluehens-ctf-2021-mixed-main-pwn-006
+name: beef-of-finitude
+slug: 006-beef-of-finitude
+original_name: beef-of-finitude
+competition_id: bluehens-ctf
+edition_year: 2021
+division_id: mixed
+round_id: main
+category: pwn
+original_category: pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/BlueHens/2021/pwn/beef-of-finitude
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

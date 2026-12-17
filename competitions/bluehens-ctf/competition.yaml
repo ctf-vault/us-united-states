@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: bluehens-ctf
+name: BlueHens
+country: US
+organizer:
+  name: Blue Hens
+  website: http://udel.edu/
+website: https://bluehens.ctfd.io/
+description: BlueHens is a capture-the-flag competition organised by Blue Hens. The archive contains 4 edition(s), from 2021 to 2026.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/603/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1298
+  url: https://ctftime.org/event/1298/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2126
+  url: https://ctftime.org/event/2126/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2512
+  url: https://ctftime.org/event/2512/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3235
+  url: https://ctftime.org/event/3235/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BlueHens
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

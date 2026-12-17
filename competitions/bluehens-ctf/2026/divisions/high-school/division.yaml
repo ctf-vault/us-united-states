@@ -1,0 +1,9 @@
+schema_version: '1.0'
+id: high-school
+name: High School
+original_name: High-school
+competition_id: bluehens-ctf
+edition_year: 2026
+description: Separate scoring bucket for high-school teams.
+verification: verified
+notes: null

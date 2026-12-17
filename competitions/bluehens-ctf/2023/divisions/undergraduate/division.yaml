@@ -1,0 +1,9 @@
+schema_version: '1.0'
+id: undergraduate
+name: Undergraduate
+original_name: Undergraduate
+competition_id: bluehens-ctf
+edition_year: 2023
+description: Separate scoring bucket for undergraduate teams.
+verification: verified
+notes: null

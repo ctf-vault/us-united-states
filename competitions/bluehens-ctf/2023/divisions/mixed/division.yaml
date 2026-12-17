@@ -1,0 +1,9 @@
+schema_version: '1.0'
+id: mixed
+name: Mixed
+original_name: Mixed
+competition_id: bluehens-ctf
+edition_year: 2023
+description: Separate scoring bucket for mixed teams.
+verification: verified
+notes: null

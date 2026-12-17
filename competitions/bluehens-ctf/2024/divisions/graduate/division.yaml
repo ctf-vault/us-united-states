@@ -1,0 +1,9 @@
+schema_version: '1.0'
+id: graduate
+name: Graduate
+original_name: Graduate
+competition_id: bluehens-ctf
+edition_year: 2024
+description: Separate scoring bucket for graduate teams.
+verification: verified
+notes: null

@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: bluehens-ctf-2024-graduate-main-web-003
+name: Nonogram_Pt._2_Disgraced
+slug: 003-nonogram-pt-2-disgraced
+original_name: Nonogram_Pt._2_Disgraced
+competition_id: bluehens-ctf
+edition_year: 2024
+division_id: graduate
+round_id: main
+category: web
+original_category: web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/BlueHens/2024/web/Nonogram_Pt._2_Disgraced
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null
