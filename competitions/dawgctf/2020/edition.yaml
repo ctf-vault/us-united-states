@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: dawgctf-2020
+competition_id: dawgctf
+year: 2020
+name: DawgCTF 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-04-10'
+  end: '2020-04-12'
+statistics:
+  participant_count: 198
+  challenge_count: null
+references:
+- title: CTFtime event 1030
+  url: https://ctftime.org/event/1030/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DawgCTF/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

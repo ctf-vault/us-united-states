@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: dawgctf-2024
+competition_id: dawgctf
+year: 2024
+name: DawgCTF 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-04-20'
+  end: '2024-04-21'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime event 2343
+  url: https://ctftime.org/event/2343/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DawgCTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: dawgctf-2025-main-network-003
+name: Space_Game_1
+slug: 003-space-game-1
+original_name: Space_Game_1
+competition_id: dawgctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: network
+original_category: net
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/DawgCTF/2025/net/Space_Game_1
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

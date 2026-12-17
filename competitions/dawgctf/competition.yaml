@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: dawgctf
+name: DawgCTF
+country: US
+organizer:
+  name: UMBC Cyber Dawgs
+  website: https://umbccd.umbc.edu/
+website: https://metactf.com/join/dawgctf26
+description: DawgCTF is a capture-the-flag competition organised by UMBC Cyber Dawgs. The archive contains 7 edition(s), from 2020 to 2026.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/437/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1030
+  url: https://ctftime.org/event/1030/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1319
+  url: https://ctftime.org/event/1319/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1633
+  url: https://ctftime.org/event/1633/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1974
+  url: https://ctftime.org/event/1974/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2343
+  url: https://ctftime.org/event/2343/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2651
+  url: https://ctftime.org/event/2651/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3102
+  url: https://ctftime.org/event/3102/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DawgCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
