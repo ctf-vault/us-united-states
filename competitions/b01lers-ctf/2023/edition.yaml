@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: b01lers-ctf-2023
+competition_id: b01lers-ctf
+year: 2023
+name: b01lers 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-03-17'
+  end: '2023-03-19'
+statistics:
+  participant_count: 59
+  challenge_count: null
+references:
+- title: CTFtime event 1875
+  url: https://ctftime.org/event/1875/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/b01lers/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

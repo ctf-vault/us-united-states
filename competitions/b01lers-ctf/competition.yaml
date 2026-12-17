@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: b01lers-ctf
+name: b01lers
+country: US
+organizer:
+  name: b01lers
+  website: http://www.cs.purdue.edu/
+website: https://b01lersc.tf/
+description: b01lers is a capture-the-flag competition organised by b01lers. The archive contains 7 edition(s), from 2020 to 2026.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/408/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 974
+  url: https://ctftime.org/event/974/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1259
+  url: https://ctftime.org/event/1259/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1583
+  url: https://ctftime.org/event/1583/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1875
+  url: https://ctftime.org/event/1875/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2250
+  url: https://ctftime.org/event/2250/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2652
+  url: https://ctftime.org/event/2652/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3153
+  url: https://ctftime.org/event/3153/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/b01lers
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
