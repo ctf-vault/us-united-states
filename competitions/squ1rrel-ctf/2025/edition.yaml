@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: squ1rrel-ctf-2025
+competition_id: squ1rrel-ctf
+year: 2025
+name: squ1rrel 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-04-04'
+  end: '2025-04-06'
+statistics:
+  participant_count: 117
+  challenge_count: null
+references:
+- title: CTFtime event 2708
+  url: https://ctftime.org/event/2708/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/squ1rrel/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

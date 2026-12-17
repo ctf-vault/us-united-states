@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: squ1rrel-ctf
+name: squ1rrel
+country: US
+organizer:
+  name: squ1rrel
+  website: https://vanderbilt.edu/
+website: https://ctf.squ1rrel.dev/
+description: squ1rrel is a capture-the-flag competition organised by squ1rrel. The archive contains 3 edition(s), from 2024 to 2026.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1110/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2370
+  url: https://ctftime.org/event/2370/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2708
+  url: https://ctftime.org/event/2708/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3234
+  url: https://ctftime.org/event/3234/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/squ1rrel
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: squ1rrel-ctf
+edition_year: 2026
+division_id: null
+name: Main
+original_name: '2026'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2026-04-17'
+  end: '2026-04-19'
+statistics:
+  challenge_count: 24
+  participant_count: 47
+references:
+- title: CTFtime event 3234
+  url: https://ctftime.org/event/3234/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/squ1rrel/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null
