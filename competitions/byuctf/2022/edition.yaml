@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: byuctf-2022
+competition_id: byuctf
+year: 2022
+name: BYUCTF 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-05-27'
+  end: '2022-05-29'
+statistics:
+  participant_count: 132
+  challenge_count: null
+references:
+- title: CTFtime event 1660
+  url: https://ctftime.org/event/1660/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BYUCTF/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: byuctf
+name: BYUCTF
+country: US
+organizer:
+  name: BYU Cyberia
+  website: https://cybersecurity.byu.edu/
+website: https://ctfd.cyberjousting.com/
+description: BYUCTF is a capture-the-flag competition organised by BYU Cyberia. The archive contains 5 edition(s), from 2022 to 2026.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/768/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1660
+  url: https://ctftime.org/event/1660/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1935
+  url: https://ctftime.org/event/1935/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2252
+  url: https://ctftime.org/event/2252/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2715
+  url: https://ctftime.org/event/2715/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3247
+  url: https://ctftime.org/event/3247/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BYUCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
