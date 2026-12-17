@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: pointeroverflow-ctf-2024
+competition_id: pointeroverflow-ctf
+year: 2024
+name: PointerOverflow 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-09-15'
+  end: '2025-01-19'
+statistics:
+  participant_count: 56
+  challenge_count: null
+references:
+- title: CTFtime event 2121
+  url: https://ctftime.org/event/2121/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/PointerOverflow/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

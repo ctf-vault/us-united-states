@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: pointeroverflow-ctf
+name: PointerOverflow
+country: US
+organizer:
+  name: UWSP Pointers
+  website: https://www.uwsp.edu/
+website: http://pointeroverflowctf.com/
+description: PointerOverflow is a capture-the-flag competition organised by UWSP Pointers. The archive contains 2 edition(s), from 2023 to 2024.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/963/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2026
+  url: https://ctftime.org/event/2026/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2121
+  url: https://ctftime.org/event/2121/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/PointerOverflow
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

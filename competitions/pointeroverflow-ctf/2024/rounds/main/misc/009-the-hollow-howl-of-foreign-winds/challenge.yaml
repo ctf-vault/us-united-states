@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: pointeroverflow-ctf-2024-main-misc-009
+name: The_Hollow_Howl_of_Foreign_Winds
+slug: 009-the-hollow-howl-of-foreign-winds
+original_name: The_Hollow_Howl_of_Foreign_Winds
+competition_id: pointeroverflow-ctf
+edition_year: 2024
+division_id: null
+round_id: main
+category: misc
+original_category: misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/PointerOverflow/2024/misc/The_Hollow_Howl_of_Foreign_Winds
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null
