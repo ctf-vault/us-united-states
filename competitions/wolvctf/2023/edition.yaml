@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: wolvctf-2023
+competition_id: wolvctf
+year: 2023
+name: WolvCTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-03-17'
+  end: '2023-03-19'
+statistics:
+  participant_count: 109
+  challenge_count: null
+references:
+- title: CTFtime event 1866
+  url: https://ctftime.org/event/1866/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WolvCTF/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

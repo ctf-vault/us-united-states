@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: wolvctf
+name: WolvCTF
+country: US
+organizer:
+  name: w01verines
+  website: https://umich.edu/
+website: https://wolvctf.io/
+description: WolvCTF is a capture-the-flag competition organised by w01verines. The archive contains 5 edition(s), from 2022 to 2026.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/766/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1612
+  url: https://ctftime.org/event/1612/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1866
+  url: https://ctftime.org/event/1866/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2240
+  url: https://ctftime.org/event/2240/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2579
+  url: https://ctftime.org/event/2579/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3049
+  url: https://ctftime.org/event/3049/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WolvCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
