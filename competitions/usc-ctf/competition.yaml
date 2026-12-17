@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: usc-ctf
+name: USC
+country: US
+organizer:
+  name: 7r0j4npwn135
+  website: null
+website: https://usc.ctfd.io/
+description: USC is a capture-the-flag competition organised by 7r0j4npwn135. The archive contains 1 edition(s), from 2024 to 2024.
+metadata:
+  established_year: 2024
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1022/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2543
+  url: https://ctftime.org/event/2543/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/USC
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.
