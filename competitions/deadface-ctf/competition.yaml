@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: deadface-ctf
+name: DEADFACE
+country: US
+organizer:
+  name: Cyber Hacktics
+  website: null
+website: https://ctf.deadface.io/
+description: DEADFACE is a capture-the-flag competition organised by Cyber Hacktics. The archive contains 4 edition(s), from 2023 to 2026.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/487/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2031
+  url: https://ctftime.org/event/2031/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2443
+  url: https://ctftime.org/event/2443/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2912
+  url: https://ctftime.org/event/2912/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3279
+  url: https://ctftime.org/event/3279/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DEADFACE
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

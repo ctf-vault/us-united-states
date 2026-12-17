@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: deadface-ctf-2023
+competition_id: deadface-ctf
+year: 2023
+name: DEADFACE 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-10-20'
+  end: '2023-10-22'
+statistics:
+  participant_count: 171
+  challenge_count: null
+references:
+- title: CTFtime event 2031
+  url: https://ctftime.org/event/2031/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DEADFACE/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
