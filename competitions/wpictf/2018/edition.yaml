@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: wpictf-2018
+competition_id: wpictf
+year: 2018
+name: WPICTF 2018
+status: completed
+verification: verified
+dates:
+  start: '2018-04-13'
+  end: '2018-04-15'
+statistics:
+  participant_count: 89
+  challenge_count: null
+references:
+- title: CTFtime event 600
+  url: https://ctftime.org/event/600/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WPICTF/2018
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
