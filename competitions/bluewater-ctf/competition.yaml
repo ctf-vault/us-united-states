@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: bluewater-ctf
+name: BlueWater
+country: US
+organizer:
+  name: Blue Water
+  website: null
+website: https://bw.ctf.ing/
+description: BlueWater is a capture-the-flag competition organised by Blue Water. The archive contains 1 edition(s), from 2024 to 2024.
+metadata:
+  established_year: 2024
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/469/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2479
+  url: https://ctftime.org/event/2479/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BlueWater
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.
