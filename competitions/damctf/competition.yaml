@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: damctf
+name: DamCTF
+country: US
+organizer:
+  name: OSUSEC
+  website: http://eecs.oregonstate.edu/
+website: https://damctf.xyz/
+description: DamCTF is a capture-the-flag competition organised by OSUSEC. The archive contains 3 edition(s), from 2020 to 2024.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/423/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1076
+  url: https://ctftime.org/event/1076/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1401
+  url: https://ctftime.org/event/1401/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2262
+  url: https://ctftime.org/event/2262/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DamCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

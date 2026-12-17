@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: damctf-2021
+competition_id: damctf
+year: 2021
+name: DamCTF 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-11-06'
+  end: '2021-11-08'
+statistics:
+  participant_count: 214
+  challenge_count: null
+references:
+- title: CTFtime event 1401
+  url: https://ctftime.org/event/1401/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DamCTF/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

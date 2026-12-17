@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: damctf-2020
+competition_id: damctf
+year: 2020
+name: DamCTF 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-10-10'
+  end: '2020-10-12'
+statistics:
+  participant_count: 96
+  challenge_count: null
+references:
+- title: CTFtime event 1076
+  url: https://ctftime.org/event/1076/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DamCTF/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
