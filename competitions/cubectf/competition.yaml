@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: cubectf
+name: CubeCTF
+country: US
+organizer:
+  name: CubeMastery
+  website: null
+website: https://cubectf.com/
+description: CubeCTF is a capture-the-flag competition organised by CubeMastery. The archive contains 1 edition(s), from 2025 to 2025.
+metadata:
+  established_year: 2025
+  recurring: false
+  formats:
+  - attack-defense
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1277/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2820
+  url: https://ctftime.org/event/2820/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CubeCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

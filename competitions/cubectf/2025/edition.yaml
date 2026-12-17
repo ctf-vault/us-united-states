@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: cubectf-2025
+competition_id: cubectf
+year: 2025
+name: CubeCTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-07-04'
+  end: '2025-07-07'
+statistics:
+  participant_count: 139
+  challenge_count: null
+references:
+- title: CTFtime event 2820
+  url: https://ctftime.org/event/2820/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CubeCTF/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
