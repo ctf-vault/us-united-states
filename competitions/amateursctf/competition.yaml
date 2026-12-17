@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: amateursctf
+name: AmateursCTF
+country: US
+organizer:
+  name: les amateurs de la competition ctf
+  website: null
+website: https://ctf.amateurs.team/
+description: AmateursCTF is a capture-the-flag competition organised by les amateurs de la competition ctf. The archive contains 3 edition(s), from 2023 to 2025.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/936/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1983
+  url: https://ctftime.org/event/1983/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2226
+  url: https://ctftime.org/event/2226/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2844
+  url: https://ctftime.org/event/2844/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/AmateursCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
