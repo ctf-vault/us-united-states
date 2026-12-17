@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: irisctf-2025
+competition_id: irisctf
+year: 2025
+name: IrisCTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-01-04'
+  end: '2025-01-06'
+statistics:
+  participant_count: 155
+  challenge_count: null
+references:
+- title: CTFtime event 2503
+  url: https://ctftime.org/event/2503/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/IrisCTF/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

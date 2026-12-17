@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: irisctf
+name: IrisCTF
+country: US
+organizer:
+  name: IrisSec
+  website: null
+website: https://2025.irisc.tf/
+description: IrisCTF is a capture-the-flag competition organised by IrisSec. The archive contains 3 edition(s), from 2023 to 2025.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/841/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1774
+  url: https://ctftime.org/event/1774/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2085
+  url: https://ctftime.org/event/2085/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2503
+  url: https://ctftime.org/event/2503/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/IrisCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

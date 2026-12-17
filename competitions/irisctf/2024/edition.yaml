@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: irisctf-2024
+competition_id: irisctf
+year: 2024
+name: IrisCTF 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-01-06'
+  end: '2024-01-08'
+statistics:
+  participant_count: 167
+  challenge_count: null
+references:
+- title: CTFtime event 2085
+  url: https://ctftime.org/event/2085/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/IrisCTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

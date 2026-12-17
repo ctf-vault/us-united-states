@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: irisctf-2023
+competition_id: irisctf
+year: 2023
+name: IrisCTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-01-07'
+  end: '2023-01-09'
+statistics:
+  participant_count: 69
+  challenge_count: null
+references:
+- title: CTFtime event 1774
+  url: https://ctftime.org/event/1774/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/IrisCTF/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
