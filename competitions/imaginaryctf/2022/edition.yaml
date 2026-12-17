@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: imaginaryctf-2022
+competition_id: imaginaryctf
+year: 2022
+name: ImaginaryCTF 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-07-15'
+  end: '2022-07-18'
+statistics:
+  participant_count: 111
+  challenge_count: null
+references:
+- title: CTFtime event 1670
+  url: https://ctftime.org/event/1670/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ImaginaryCTF/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

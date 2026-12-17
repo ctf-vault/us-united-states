@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: imaginaryctf-2024
+competition_id: imaginaryctf
+year: 2024
+name: ImaginaryCTF 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-07-19'
+  end: '2024-07-21'
+statistics:
+  participant_count: 281
+  challenge_count: null
+references:
+- title: CTFtime event 2396
+  url: https://ctftime.org/event/2396/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ImaginaryCTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

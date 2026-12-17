@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: imaginaryctf
+name: ImaginaryCTF
+country: US
+organizer:
+  name: '[sqrt (-1) + 1]'
+  website: null
+website: https://2024.imaginaryctf.org/
+description: ImaginaryCTF is a capture-the-flag competition organised by [sqrt (-1) + 1]. The archive contains 4 edition(s), from 2021 to 2024.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/615/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1384
+  url: https://ctftime.org/event/1384/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1670
+  url: https://ctftime.org/event/1670/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2015
+  url: https://ctftime.org/event/2015/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2396
+  url: https://ctftime.org/event/2396/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ImaginaryCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
