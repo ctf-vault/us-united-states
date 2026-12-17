@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: plaidctf-2019
+competition_id: plaidctf
+year: 2019
+name: Plaid 2019
+status: completed
+verification: verified
+dates:
+  start: '2019-04-12'
+  end: '2019-04-14'
+statistics:
+  participant_count: 168
+  challenge_count: null
+references:
+- title: CTFtime event 743
+  url: https://ctftime.org/event/743/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/PlaidCTF/2019
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

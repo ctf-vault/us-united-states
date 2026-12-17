@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: plaidctf-2022
+competition_id: plaidctf
+year: 2022
+name: Plaid 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-04-08'
+  end: '2022-04-09'
+statistics:
+  participant_count: 183
+  challenge_count: null
+references:
+- title: CTFtime event 1542
+  url: https://ctftime.org/event/1542/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/PlaidCTF/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

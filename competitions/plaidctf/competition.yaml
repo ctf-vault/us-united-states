@@ -1,0 +1,58 @@
+schema_version: '1.0'
+id: plaidctf
+name: Plaid
+country: US
+organizer:
+  name: Plaid Parliament of Pwning
+  website: https://www.cmu.edu/
+website: https://plaidctf.com/
+description: Plaid is a capture-the-flag competition organised by Plaid Parliament of Pwning. The archive contains 8 edition(s), from 2018 to 2025.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/10/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 617
+  url: https://ctftime.org/event/617/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 743
+  url: https://ctftime.org/event/743/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 936
+  url: https://ctftime.org/event/936/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1199
+  url: https://ctftime.org/event/1199/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1542
+  url: https://ctftime.org/event/1542/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1770
+  url: https://ctftime.org/event/1770/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2245
+  url: https://ctftime.org/event/2245/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2508
+  url: https://ctftime.org/event/2508/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/PlaidCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
