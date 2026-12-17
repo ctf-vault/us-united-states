@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: texsaw-ctf
+name: TexSAW
+country: US
+organizer:
+  name: UTD TexSAW
+  website: https://www.utdallas.edu/
+website: https://texsaw.org/
+description: TexSAW is a capture-the-flag competition organised by UTD TexSAW. The archive contains 4 edition(s), from 2023 to 2026.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/926/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1959
+  url: https://ctftime.org/event/1959/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2281
+  url: https://ctftime.org/event/2281/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2736
+  url: https://ctftime.org/event/2736/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3130
+  url: https://ctftime.org/event/3130/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TexSAW
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
