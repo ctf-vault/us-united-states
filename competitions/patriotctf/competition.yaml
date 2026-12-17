@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: patriotctf
+name: PatriotCTF
+country: US
+organizer:
+  name: Competitive Cyber at Mason
+  website: https://cybersecurity.gmu.edu/
+website: http://pctf.competitivecyber.club/
+description: PatriotCTF is a capture-the-flag competition organised by Competitive Cyber at Mason. The archive contains 4 edition(s), from 2022 to 2025.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/737/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1616
+  url: https://ctftime.org/event/1616/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2030
+  url: https://ctftime.org/event/2030/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2426
+  url: https://ctftime.org/event/2426/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2850
+  url: https://ctftime.org/event/2850/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/PatriotCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
